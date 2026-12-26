@@ -1,5 +1,11 @@
 # Proyecto Semanal — Funciones de Agregación
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Semana 06 — Evidencia de Producto (30%)
 
 Genera reportes de resumen sobre los datos de tu **dominio asignado**

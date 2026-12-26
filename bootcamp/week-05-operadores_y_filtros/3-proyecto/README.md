@@ -1,5 +1,11 @@
 # Proyecto Semanal — Operadores y Filtros
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Semana 05 — Evidencia de Producto (30%)
 
 Escribe consultas de filtrado sobre el esquema de tu **dominio asignado**
